@@ -4,25 +4,25 @@
 
 def get_variables():
     # Целое число
-    integer_number = None
+    integer_number = 3
 
     # Число с плавающей точкой
-    float_number = None
+    float_number = 3.14
 
     # Строка
-    string_value = None
+    string_value = 'str'
 
     # Логическое значение (истина)
-    boolean_true = None
+    boolean_true = True
 
     # Логическое значение (ложь)
-    boolean_false = None
+    boolean_false = False
 
     # Список из чисел от 1 до 5
-    list_of_numbers = None
+    list_of_numbers = [1,2,3,4,5]
 
     # Словарь с ключами 'name' и 'age', и соответствующими значениями
-    dictionary = None
+    dictionary = {'name':'Nikita','age':18}
 
     # Вернуть все переменные в виде кортежа
     return (
