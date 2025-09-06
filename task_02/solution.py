@@ -15,7 +15,7 @@ def subtract(a, b):
     Вычитание b из a
     """
     # Ваш код здесь
-    return b-a
+    return a-b
 
 
 def multiply(a, b):

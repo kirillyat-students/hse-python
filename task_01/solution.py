@@ -22,7 +22,7 @@ def get_variables():
     list_of_numbers = [1,2,3,4,5]
 
     # Словарь с ключами 'name' и 'age', и соответствующими значениями
-    dictionary = {name:'Nikita',age:18}
+    dictionary = {'name':'Nikita','age':18}
 
     # Вернуть все переменные в виде кортежа
     return (
