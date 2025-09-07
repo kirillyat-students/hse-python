@@ -8,7 +8,7 @@ def create_person(name, age, city):
     с ключами 'name', 'age', 'city'
     """
     # Ваш код здесь
-    pass
+    return {'name': name, 'age': age, 'city':city}
 
 
 def get_value(dictionary, key, default=None):
@@ -17,7 +17,7 @@ def get_value(dictionary, key, default=None):
     Если ключ отсутствует, возвращает default
     """
     # Ваш код здесь
-    pass
+    return dictionary[key] if key in dictionary else default
 
 
 def update_dict(dictionary, key, value):
@@ -26,7 +26,8 @@ def update_dict(dictionary, key, value):
     Возвращает обновленный словарь
     """
     # Ваш код здесь
-    pass
+    dictionary[key] = value
+    return dictionary
 
 
 def merge_dicts(dict1, dict2):
@@ -35,8 +36,12 @@ def merge_dicts(dict1, dict2):
     Если ключи повторяются, значения из dict2 имеют приоритет
     """
     # Ваш код здесь
-    pass
-
+    ala = {}
+    for k, v in dict1.items():
+        ala[k] = v
+    for k, v in dict2.items():
+        ala[k] = v
+    return ala
 
 def invert_dict(dictionary):
     """
@@ -44,7 +49,10 @@ def invert_dict(dictionary):
     Предполагается, что значения в исходном словаре уникальны
     """
     # Ваш код здесь
-    pass
+    a = {}
+    for k, v in dictionary.items():
+        a[v] = k
+    return a
 
 
 def count_words(text):
@@ -54,7 +62,17 @@ def count_words(text):
     Слова приводятся к нижнему регистру и очищаются от знаков препинания
     """
     # Ваш код здесь
-    pass
+    txt = ''
+    for i in text:
+        if i.isalpha() or i == ' ':
+            txt += i.lower()
+    a = {}
+    for i in txt.split():
+        if i in a:
+            a[i] += 1
+        else:
+            a[i] = 1
+    return a
 
 
 def filter_by_value(dictionary, condition):
@@ -67,4 +85,10 @@ def filter_by_value(dictionary, condition):
     Вернет: {'b': 2, 'c': 3}
     """
     # Ваш код здесь
-    pass
+    aa = {}
+    for k, v in dictionary.items():
+        if condition(v):
+            aa[k] = v
+    return aa
+
+
