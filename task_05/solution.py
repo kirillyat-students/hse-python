@@ -7,7 +7,7 @@ def sum_of_numbers(n):
     Возвращает сумму чисел от 1 до n включительно
     """
     # Ваш код здесь
-    pass
+    return sum(range(1, n + 1))
 
 
 def factorial(n):
@@ -16,7 +16,10 @@ def factorial(n):
     Для n <= 1 возвращает 1
     """
     # Ваш код здесь
-    pass
+    ans = 1
+    for i in range(2, n + 1):
+        ans *= i
+    return ans
 
 
 def count_vowels(s):
@@ -25,7 +28,12 @@ def count_vowels(s):
     Гласные: 'a', 'e', 'i', 'o', 'u' (регистр не имеет значения)
     """
     # Ваш код здесь
-    pass
+    s = s.lower()
+    c = 0
+    for i in s:
+        if i in 'aeiou':
+            c += 1
+    return c
 
 
 def find_max(numbers):
@@ -34,7 +42,10 @@ def find_max(numbers):
     Если список пуст, возвращает None
     """
     # Ваш код здесь
-    pass
+    if numbers:
+        return max(numbers)
+    else:
+        return None
 
 
 def filter_even_numbers(numbers):
@@ -42,7 +53,11 @@ def filter_even_numbers(numbers):
     Возвращает новый список, содержащий только четные числа из списка numbers
     """
     # Ваш код здесь
-    pass
+    news = []
+    for i in numbers:
+        if i % 2 == 0:
+            news.append(i)
+    return news
 
 
 def generate_multiplication_table(n):
@@ -56,4 +71,10 @@ def generate_multiplication_table(n):
     ]
     """
     # Ваш код здесь
-    pass
+    a = []
+    for i in range(1, n + 1):
+        line = []
+        for j in range(1, n + 1):
+            line.append(i * j)
+        a.append(line)
+    return a

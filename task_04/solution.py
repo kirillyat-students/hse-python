@@ -7,7 +7,10 @@ def is_positive(number):
     Возвращает True, если число положительное, иначе False
     """
     # Ваш код здесь
-    pass
+    if number > 0:
+        return True
+    else:
+        return False
 
 
 def is_even(number):
@@ -15,7 +18,10 @@ def is_even(number):
     Возвращает True, если число четное, иначе False
     """
     # Ваш код здесь
-    pass
+    if number % 2 == 0:
+        return True
+    else:
+        return False
 
 
 def is_in_range(number, start, end):
@@ -23,7 +29,10 @@ def is_in_range(number, start, end):
     Возвращает True, если число находится в диапазоне [start, end], иначе False
     """
     # Ваш код здесь
-    pass
+    if number in range(start, end+1):
+        return True
+    else:
+        return False
 
 
 def max_of_three(a, b, c):
@@ -31,7 +40,7 @@ def max_of_three(a, b, c):
     Возвращает максимальное из трех чисел
     """
     # Ваш код здесь
-    pass
+    return max(a, b, c)
 
 
 def fizz_buzz(number):
@@ -42,7 +51,15 @@ def fizz_buzz(number):
     Иначе возвращает само число в виде строки
     """
     # Ваш код здесь
-    pass
+    if number % 3 == 0 and number % 5 == 0:
+        return 'FizzBuzz'
+    elif number % 3 == 0:
+        return 'Fizz'
+    elif number % 5 == 0:
+        return 'Buzz'
+    else:
+        return str(number)
+        
 
 
 def grade_converter(score):
@@ -56,4 +73,15 @@ def grade_converter(score):
     Если score не в диапазоне 0-100, возвращает 'Invalid score'
     """
     # Ваш код здесь
-    pass
+    if score < 0 or score > 100:
+        return 'Invalid score'
+    elif 0 <= score <= 59:
+        return 'F'
+    elif 60 <= score <= 69:
+        return 'D'
+    elif 70 <= score <= 79:
+        return 'C'
+    elif 80 <= score <= 89:
+        return 'B'
+    elif 90 <= score <= 100:
+        return "A"

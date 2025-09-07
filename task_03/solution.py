@@ -7,7 +7,10 @@ def string_length(s):
     Возвращает длину строки
     """
     # Ваш код здесь
-    pass
+    cc = 0
+    for i in s:
+        cc += 1
+    return cc
 
 
 def string_concatenation(s1, s2):
@@ -15,7 +18,7 @@ def string_concatenation(s1, s2):
     Соединяет две строки
     """
     # Ваш код здесь
-    pass
+    return s1 + s2
 
 
 def string_to_uppercase(s):
@@ -23,7 +26,10 @@ def string_to_uppercase(s):
     Преобразует строку к верхнему регистру
     """
     # Ваш код здесь
-    pass
+    st = ''
+    for i in s:
+        st += i.upper()
+    return st
 
 
 def string_to_lowercase(s):
@@ -31,7 +37,7 @@ def string_to_lowercase(s):
     Преобразует строку к нижнему регистру
     """
     # Ваш код здесь
-    pass
+    return s.lower()
 
 
 def string_replace(s, old, new):
@@ -39,7 +45,7 @@ def string_replace(s, old, new):
     Заменяет в строке s все вхождения подстроки old на new
     """
     # Ваш код здесь
-    pass
+    return s.replace(old, new)
 
 
 def string_split(s, delimiter):
@@ -47,7 +53,9 @@ def string_split(s, delimiter):
     Разбивает строку по указанному разделителю
     """
     # Ваш код здесь
-    pass
+    if not delimiter:
+        return list(s)
+    return s.split(delimiter)
 
 
 def string_strip(s):
@@ -55,7 +63,7 @@ def string_strip(s):
     Удаляет начальные и конечные пробелы из строки
     """
     # Ваш код здесь
-    pass
+    return s.strip()
 
 
 def is_palindrome(s):
@@ -65,4 +73,5 @@ def is_palindrome(s):
     Регистр и пробелы не учитываются
     """
     # Ваш код здесь
-    pass
+    s = ''.join([i for i in s.lower() if s.isalnum()])
+    return True if s == s[::-1] else False
